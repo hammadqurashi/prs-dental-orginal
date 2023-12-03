@@ -8,9 +8,9 @@
     "gatsby"
   ],
   "scripts": {
-    "dev": "gatsby develop",
-    "start": "gatsby develop",
-    "build": "gatsby build",
+    "dev": "node init && gatsby develop",
+    "start": "node init && gatsby develop",
+    "build": "node init && gatsby build",
     "serve": "gatsby serve",
     "clean": "gatsby clean"
   },

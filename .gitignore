@@ -1,6 +1,4 @@
 node_modules/
 .cache/
 public
-.env
-.env.development
-.env.production
+config.bat
